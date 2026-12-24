@@ -3,6 +3,7 @@
 /* ===== Theme ===== */
 
 :root {
+  color-scheme: only light;
   --text-color: #1f2d3a;
   --heading-color: #274257;
   --title-color: #33566f;
@@ -19,6 +20,7 @@
 }
 
 :root[data-theme="dark"] {
+  color-scheme: only dark;
   --text-color: #e5edf4;
   --heading-color: #d6e2ec;
   --title-color: #c8d9e7;
