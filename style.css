@@ -615,7 +615,7 @@ h3 {
 
 /* ===== Mobile ===== */
 
-@media (max-width: 800px) {
+@media (max-width: 860px) {
   body {
     padding-top: 120px;
     font-size: 17px;
@@ -703,6 +703,17 @@ h3 {
   .page-header.with-back-link .back-link {
     margin-bottom: 6px;
     display: block;
+  }
+}
+
+@media (max-width: 560px) {
+  body {
+    padding-top: 150px;
+  }
+
+  .topbar-right {
+    flex-wrap: wrap;
+    row-gap: 10px;
   }
 }
 
