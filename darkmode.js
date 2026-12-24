@@ -33,6 +33,11 @@ document.addEventListener("DOMContentLoaded", () => {
   if (btn) btn.addEventListener("click", toggleTheme);
 });
 
+// Back/Forward can restore a page from memory with the old theme.
+window.addEventListener("pageshow", (event) => {
+  if (event.persisted) applyTheme(getPreferredTheme());
+});
+
 const media = window.matchMedia("(prefers-color-scheme: dark)");
 media.addEventListener("change", (event) => {
   if (!localStorage.getItem(THEME_KEY)) {
