@@ -7,14 +7,14 @@
 
   <url>
     <loc>https://vishvajeetn.org/</loc>
-    <lastmod>2026-04-11T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-24T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
   </url>
 
   <url>
     <loc>https://vishvajeetn.org/index.html</loc>
-    <lastmod>2026-04-11T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-24T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -45,6 +45,13 @@
     <lastmod>2026-04-11T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://vishvajeetn.org/contact.html</loc>
+    <lastmod>2026-12-24T00:00:00+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.70</priority>
   </url>
 
   <url>
@@ -84,7 +91,7 @@
 
   <url>
     <loc>https://vishvajeetn.org/i.html</loc>
-    <lastmod>2026-04-11T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-24T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.50</priority>
   </url>
